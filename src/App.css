@@ -28,6 +28,13 @@
   color: #61dafb;
 }
 
+/* Common input height for all text fields */
+.input {
+  height: 20px;
+}
+
+/* Common input style for all text fields */
+
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
